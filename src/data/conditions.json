@@ -1,19 +1,19 @@
 {
   "shared": {
-    "date": "Wednesday, December 9, 2026",
-    "dateISO": "2026-12-09",
+    "date": "Thursday, December 10, 2026",
+    "dateISO": "2026-12-10",
     "beachFlag": {
       "color": "yellow",
-      "ripCurrentRisk": "moderate",
-      "surfHeight": "around 1 ft",
+      "ripCurrentRisk": "high",
+      "surfHeight": "Around 2 ft",
       "purpleFlag": false,
       "notes": "Official flag and current NWS South Walton surf-zone forecast verified.",
       "source": "Visit South Walton official flag widget + NWS Tallahassee Surf Zone Forecast (FLZ108)",
-      "updated": "December 9, 2026",
+      "updated": "December 10, 2026",
       "sourceUrl": "https://www.visitsouthwalton.com/beach-safety/",
-      "nwsProductUrl": "https://api.weather.gov/products/2172911d-9749-4975-9252-18424407778d",
-      "nwsIssuedAt": "2026-12-09T09:29:00+00:00",
-      "updatedAt": "2026-12-09T20:42:38.768Z",
+      "nwsProductUrl": "https://api.weather.gov/products/bdddbefc-414f-4573-977d-b01938b39198",
+      "nwsIssuedAt": "2026-12-10T09:31:00+00:00",
+      "updatedAt": "2026-12-10T22:28:37.163Z",
       "officialPostedAt": "2026-12-08 02:11:28"
     },
     "surfBiteStatus": "current",
@@ -21,19 +21,19 @@
     "surfBiteSource": "Northwest Florida Fishing Report",
     "surfBiteSourceUrl": "https://northwestfloridafishingreport.libsyn.com/trophy-pompano-winter-surf-fishing-and-finding-offshore-pelagics",
     "surfBiteSourceDate": "2026-12-04",
-    "surfBiteRefreshedAt": "2026-12-09T20:42:38.822Z",
+    "surfBiteRefreshedAt": "2026-12-10T22:28:37.221Z",
     "tideEvents": [
       {
         "type": "L",
-        "time": "3:08 AM"
+        "time": "3:52 AM"
       },
       {
         "type": "H",
-        "time": "4:10 PM"
+        "time": "4:52 PM"
       }
     ],
-    "moonPhase": "New Moon (~2% illuminated) — strong tidal push (spring tide)",
-    "lastUpdated": "12/9/2026, 2:42:38 PM CT · Source: National Weather Service + NOAA Tides (station 8729511) + Open-Meteo Marine · Auto-refreshed",
+    "moonPhase": "Waxing Crescent (~5% illuminated) — strong tidal push (spring tide)",
+    "lastUpdated": "12/10/2026, 4:28:36 PM CT · Source: National Weather Service + NOAA Tides (station 8729511) + Open-Meteo Marine · Auto-refreshed",
     "surfBiteSourceKind": "podcast",
     "surfBiteHeadline": "Trophy Pompano, Winter Surf Fishing, and Finding Offshore Pelagics",
     "surfBiteMentionsSurf": true
@@ -41,576 +41,576 @@
   "locations": {
     "dune-allen-beach": {
       "wind": {
-        "speed": 10,
-        "dir": "NNE",
-        "description": "NNE 5 to 10 mph"
+        "speed": 25,
+        "dir": "WNW",
+        "description": "WNW 25 mph"
       },
-      "weather": "Showers And Thunderstorms · High 63°F",
-      "tide": "High tide ~4:10 PM · Low tide ~3:08 AM · Sunrise 6:30 AM",
+      "weather": "Mostly Sunny · High 62°F",
+      "tide": "High tide ~4:52 PM · Low tide ~3:52 AM · Sunrise 6:30 AM",
       "sunrise": "6:30 AM",
       "sunset": "4:44 PM",
       "stormWindow": "before 10AM",
-      "stormChance": 96,
-      "sky": "Cloudy",
-      "waterTemp": 68,
+      "stormChance": 0,
+      "sky": "Bright sun",
+      "waterTemp": 69,
       "wave": {
-        "height": 0.7,
-        "period": 5.2,
-        "direction": "S",
-        "swellHeight": 0.5,
-        "swellPeriod": 5.7,
+        "height": 2.6,
+        "period": 3.6,
+        "direction": "W",
+        "swellHeight": 1.1,
+        "swellPeriod": 4.3,
         "swellDirection": "S",
-        "windWaveHeight": 0.3
+        "windWaveHeight": 2.3
       },
       "marineSource": {
         "provider": "Open-Meteo Marine API",
         "type": "model",
         "observed": false,
-        "validTime": "2026-12-09T20:30",
-        "fetchedAt": "2026-12-09T20:42:35.087Z",
+        "validTime": "2026-12-10T22:15",
+        "fetchedAt": "2026-12-10T22:28:33.048Z",
         "gridLatitude": 30.375,
         "gridLongitude": -86.29166
       },
       "forecast": [
         {
-          "day": "Wed, Dec 9",
-          "label": "Today",
-          "high": 63,
-          "low": null,
-          "wind": "NNE 5 to 10 mph",
-          "storms": 96,
-          "headline": "Showers And Thunderstorms",
-          "fishingScore": 4.7,
-          "aiCall": "Showers and thunderstorms. Mostly cloudy. High near 63, with temperatures falling to around 59 in the afternoon. North northeast wind 5 to 10 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
-          "emoji": "⛈️"
-        },
-        {
           "day": "Thu, Dec 10",
-          "label": "Tomorrow",
+          "label": "Today",
           "high": 62,
           "low": null,
-          "wind": "WNW 10 to 20 mph",
+          "wind": "WNW 25 mph",
           "storms": 0,
-          "headline": "Partly Sunny",
+          "headline": "Mostly Sunny",
           "fishingScore": 7.5,
-          "aiCall": "Partly sunny, with a high near 62. West northwest wind 10 to 20 mph, with gusts as high as 30 mph.",
+          "aiCall": "Mostly sunny, with a high near 62. West northwest wind around 25 mph.",
           "emoji": "☀️"
         },
         {
           "day": "Fri, Dec 11",
-          "label": "Friday",
-          "high": 57,
+          "label": "Tomorrow",
+          "high": 58,
           "low": null,
-          "wind": "N 5 to 15 mph",
+          "wind": "NNW 5 to 15 mph",
           "storms": 0,
           "headline": "Sunny",
           "fishingScore": 8.5,
-          "aiCall": "Sunny, with a high near 57. North wind 5 to 15 mph.",
+          "aiCall": "Sunny. High near 58, with temperatures falling to around 55 in the afternoon. North northwest wind 5 to 15 mph.",
+          "emoji": "☀️"
+        },
+        {
+          "day": "Sat, Dec 12",
+          "label": "Saturday",
+          "high": 63,
+          "low": null,
+          "wind": "E 10 to 15 mph",
+          "storms": 7,
+          "headline": "Partly Sunny",
+          "fishingScore": 8.2,
+          "aiCall": "Partly sunny, with a high near 63. East wind 10 to 15 mph.",
           "emoji": "☀️"
         }
       ],
       "openMeteo": [
         {
-          "high": 63,
-          "low": 51,
-          "stormChance": 87,
-          "windSpeed": 11,
-          "windDir": "NE",
-          "summary": "Rain"
-        },
-        {
-          "high": 59,
-          "low": 47,
-          "stormChance": 13,
-          "windSpeed": 17,
+          "high": 60,
+          "low": 50,
+          "stormChance": 29,
+          "windSpeed": 14,
           "windDir": "NW",
           "summary": "Overcast"
         },
         {
-          "high": 60,
-          "low": 42,
+          "high": 55,
+          "low": 44,
           "stormChance": 0,
-          "windSpeed": 13,
+          "windSpeed": 11,
           "windDir": "N",
           "summary": "Clear"
+        },
+        {
+          "high": 62,
+          "low": 42,
+          "stormChance": 21,
+          "windSpeed": 13,
+          "windDir": "E",
+          "summary": "Overcast"
         }
       ],
       "previousDay": {
         "wind": {
-          "dir": "NW",
-          "speed": 5
+          "dir": "NNE",
+          "speed": 10
         },
-        "high": 64,
-        "stormChance": 0,
-        "tide": "High tide ~3:25 PM · Low tide ~2:17 AM · Sunrise 6:29 AM",
+        "high": 63,
+        "stormChance": 96,
+        "tide": "High tide ~4:10 PM · Low tide ~3:08 AM · Sunrise 6:30 AM",
         "wave": {
-          "height": 1.1,
-          "period": 5.9,
+          "height": 0.7,
+          "period": 5.2,
           "direction": "S",
-          "swellHeight": 0.7,
-          "swellPeriod": 5.8,
+          "swellHeight": 0.5,
+          "swellPeriod": 5.7,
           "swellDirection": "S",
-          "windWaveHeight": 0
+          "windWaveHeight": 0.3
         }
       }
     },
     "blue-mountain-beach": {
       "wind": {
-        "speed": 5,
-        "dir": "N",
-        "description": "N 5 mph"
+        "speed": 15,
+        "dir": "WNW",
+        "description": "WNW 15 mph"
       },
-      "weather": "Showers And Thunderstorms · High 63°F",
-      "tide": "High tide ~4:10 PM · Low tide ~3:08 AM · Sunrise 6:29 AM",
-      "sunrise": "6:29 AM",
+      "weather": "Mostly Sunny · High 62°F",
+      "tide": "High tide ~4:52 PM · Low tide ~3:52 AM · Sunrise 6:30 AM",
+      "sunrise": "6:30 AM",
       "sunset": "4:44 PM",
       "stormWindow": "before 10AM",
-      "stormChance": 96,
-      "sky": "Cloudy",
-      "waterTemp": 68,
+      "stormChance": 0,
+      "sky": "Bright sun",
+      "waterTemp": 69,
       "wave": {
-        "height": 0.7,
-        "period": 5.7,
-        "direction": "S",
-        "swellHeight": 0.5,
-        "swellPeriod": 5.7,
+        "height": 2.5,
+        "period": 3.6,
+        "direction": "W",
+        "swellHeight": 1.1,
+        "swellPeriod": 4.3,
         "swellDirection": "S",
-        "windWaveHeight": 0.2
+        "windWaveHeight": 2.2
       },
       "marineSource": {
         "provider": "Open-Meteo Marine API",
         "type": "model",
         "observed": false,
-        "validTime": "2026-12-09T20:30",
-        "fetchedAt": "2026-12-09T20:42:35.806Z",
+        "validTime": "2026-12-10T22:15",
+        "fetchedAt": "2026-12-10T22:28:33.794Z",
         "gridLatitude": 30.375,
         "gridLongitude": -86.20833
       },
       "forecast": [
         {
-          "day": "Wed, Dec 9",
-          "label": "Today",
-          "high": 63,
-          "low": null,
-          "wind": "N 5 mph",
-          "storms": 96,
-          "headline": "Showers And Thunderstorms",
-          "fishingScore": 4.7,
-          "aiCall": "Showers and thunderstorms. Cloudy. High near 63, with temperatures falling to around 56 in the afternoon. North wind around 5 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
-          "emoji": "⛈️"
-        },
-        {
           "day": "Thu, Dec 10",
-          "label": "Tomorrow",
+          "label": "Today",
           "high": 62,
           "low": null,
-          "wind": "WNW 5 to 15 mph",
-          "storms": 1,
-          "headline": "Partly Sunny",
+          "wind": "WNW 15 mph",
+          "storms": 0,
+          "headline": "Mostly Sunny",
           "fishingScore": 8.5,
-          "aiCall": "Partly sunny. High near 62, with temperatures falling to around 58 in the afternoon. West northwest wind 5 to 15 mph, with gusts as high as 30 mph.",
+          "aiCall": "Mostly sunny. High near 62, with temperatures falling to around 58 in the afternoon. West northwest wind around 15 mph, with gusts as high as 30 mph.",
           "emoji": "☀️"
         },
         {
           "day": "Fri, Dec 11",
-          "label": "Friday",
+          "label": "Tomorrow",
           "high": 57,
           "low": null,
-          "wind": "N 5 to 10 mph",
+          "wind": "NNW 5 to 10 mph",
           "storms": 0,
           "headline": "Sunny",
           "fishingScore": 9,
-          "aiCall": "Sunny, with a high near 57. North wind 5 to 10 mph.",
+          "aiCall": "Sunny. High near 57, with temperatures falling to around 53 in the afternoon. North northwest wind 5 to 10 mph.",
+          "emoji": "☀️"
+        },
+        {
+          "day": "Sat, Dec 12",
+          "label": "Saturday",
+          "high": 62,
+          "low": null,
+          "wind": "E 5 to 10 mph",
+          "storms": 7,
+          "headline": "Areas Of Frost then Partly Sunny",
+          "fishingScore": 8.7,
+          "aiCall": "Areas of frost before 8am. Partly sunny, with a high near 62. East wind 5 to 10 mph, with gusts as high as 20 mph.",
           "emoji": "☀️"
         }
       ],
       "openMeteo": [
         {
-          "high": 63,
+          "high": 60,
           "low": 50,
-          "stormChance": 86,
-          "windSpeed": 10,
-          "windDir": "NE",
-          "summary": "Rain"
-        },
-        {
-          "high": 59,
-          "low": 48,
-          "stormChance": 14,
-          "windSpeed": 20,
+          "stormChance": 34,
+          "windSpeed": 17,
           "windDir": "NW",
           "summary": "Overcast"
         },
         {
-          "high": 60,
-          "low": 42,
+          "high": 55,
+          "low": 43,
           "stormChance": 0,
-          "windSpeed": 16,
+          "windSpeed": 13,
           "windDir": "N",
           "summary": "Clear"
+        },
+        {
+          "high": 64,
+          "low": 42,
+          "stormChance": 22,
+          "windSpeed": 28,
+          "windDir": "E",
+          "summary": "Light drizzle"
         }
       ],
       "previousDay": {
         "wind": {
-          "dir": "NW",
+          "dir": "N",
           "speed": 5
         },
-        "high": 64,
-        "stormChance": 0,
-        "tide": "High tide ~3:25 PM · Low tide ~2:17 AM · Sunrise 6:29 AM",
+        "high": 63,
+        "stormChance": 96,
+        "tide": "High tide ~4:10 PM · Low tide ~3:08 AM · Sunrise 6:29 AM",
         "wave": {
-          "height": 1,
-          "period": 6,
+          "height": 0.7,
+          "period": 5.7,
           "direction": "S",
-          "swellHeight": 0.7,
+          "swellHeight": 0.5,
           "swellPeriod": 5.7,
           "swellDirection": "S",
-          "windWaveHeight": 0
+          "windWaveHeight": 0.2
         }
       }
     },
     "grayton-beach": {
       "wind": {
-        "speed": 10,
-        "dir": "NNE",
-        "description": "NNE 5 to 10 mph"
+        "speed": 20,
+        "dir": "WNW",
+        "description": "WNW 20 mph"
       },
-      "weather": "Showers And Thunderstorms · High 63°F",
-      "tide": "High tide ~4:10 PM · Low tide ~3:08 AM · Sunrise 6:29 AM",
-      "sunrise": "6:29 AM",
+      "weather": "Mostly Sunny · High 62°F",
+      "tide": "High tide ~4:52 PM · Low tide ~3:52 AM · Sunrise 6:30 AM",
+      "sunrise": "6:30 AM",
       "sunset": "4:44 PM",
       "stormWindow": "before 10AM",
-      "stormChance": 96,
-      "sky": "Cloudy",
+      "stormChance": 0,
+      "sky": "Bright sun",
       "waterTemp": 69,
       "wave": {
-        "height": 0.7,
-        "period": 5.9,
-        "direction": "S",
-        "swellHeight": 0.6,
-        "swellPeriod": 5.7,
+        "height": 3,
+        "period": 3.8,
+        "direction": "W",
+        "swellHeight": 1.2,
+        "swellPeriod": 4.6,
         "swellDirection": "S",
-        "windWaveHeight": 0.1
+        "windWaveHeight": 2.8
       },
       "marineSource": {
         "provider": "Open-Meteo Marine API",
         "type": "model",
         "observed": false,
-        "validTime": "2026-12-09T20:30",
-        "fetchedAt": "2026-12-09T20:42:36.779Z",
+        "validTime": "2026-12-10T22:15",
+        "fetchedAt": "2026-12-10T22:28:34.728Z",
         "gridLatitude": 30.291664,
         "gridLongitude": -86.12499
       },
       "forecast": [
         {
-          "day": "Wed, Dec 9",
-          "label": "Today",
-          "high": 63,
-          "low": null,
-          "wind": "NNE 5 to 10 mph",
-          "storms": 96,
-          "headline": "Showers And Thunderstorms",
-          "fishingScore": 4.7,
-          "aiCall": "Showers and thunderstorms. Mostly cloudy. High near 63, with temperatures falling to around 58 in the afternoon. North northeast wind 5 to 10 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
-          "emoji": "⛈️"
-        },
-        {
           "day": "Thu, Dec 10",
-          "label": "Tomorrow",
+          "label": "Today",
           "high": 62,
           "low": null,
-          "wind": "WNW 10 to 20 mph",
-          "storms": 1,
-          "headline": "Partly Sunny",
+          "wind": "WNW 20 mph",
+          "storms": 0,
+          "headline": "Mostly Sunny",
           "fishingScore": 7.5,
-          "aiCall": "Partly sunny, with a high near 62. West northwest wind 10 to 20 mph, with gusts as high as 30 mph.",
+          "aiCall": "Mostly sunny, with a high near 62. West northwest wind around 20 mph, with gusts as high as 30 mph.",
           "emoji": "☀️"
         },
         {
           "day": "Fri, Dec 11",
-          "label": "Friday",
-          "high": 57,
+          "label": "Tomorrow",
+          "high": 58,
           "low": null,
-          "wind": "N 5 to 15 mph",
+          "wind": "NNW 5 to 15 mph",
           "storms": 0,
           "headline": "Sunny",
           "fishingScore": 8.5,
-          "aiCall": "Sunny, with a high near 57. North wind 5 to 15 mph.",
+          "aiCall": "Sunny. High near 58, with temperatures falling to around 55 in the afternoon. North northwest wind 5 to 15 mph.",
+          "emoji": "☀️"
+        },
+        {
+          "day": "Sat, Dec 12",
+          "label": "Saturday",
+          "high": 63,
+          "low": null,
+          "wind": "E 10 to 15 mph",
+          "storms": 7,
+          "headline": "Partly Sunny",
+          "fishingScore": 8.2,
+          "aiCall": "Partly sunny, with a high near 63. East wind 10 to 15 mph.",
           "emoji": "☀️"
         }
       ],
       "openMeteo": [
         {
-          "high": 64,
+          "high": 61,
           "low": 50,
-          "stormChance": 87,
-          "windSpeed": 10,
-          "windDir": "NE",
-          "summary": "Rain"
-        },
-        {
-          "high": 60,
-          "low": 47,
-          "stormChance": 15,
-          "windSpeed": 15,
+          "stormChance": 36,
+          "windSpeed": 12,
           "windDir": "NW",
           "summary": "Overcast"
         },
         {
-          "high": 61,
+          "high": 55,
           "low": 43,
           "stormChance": 0,
-          "windSpeed": 12,
+          "windSpeed": 11,
           "windDir": "N",
           "summary": "Clear"
+        },
+        {
+          "high": 63,
+          "low": 41,
+          "stormChance": 22,
+          "windSpeed": 11,
+          "windDir": "E",
+          "summary": "Light drizzle"
         }
       ],
       "previousDay": {
         "wind": {
-          "dir": "NW",
-          "speed": 5
+          "dir": "NNE",
+          "speed": 10
         },
-        "high": 64,
-        "stormChance": 0,
-        "tide": "High tide ~3:25 PM · Low tide ~2:17 AM · Sunrise 6:29 AM",
+        "high": 63,
+        "stormChance": 96,
+        "tide": "High tide ~4:10 PM · Low tide ~3:08 AM · Sunrise 6:29 AM",
         "wave": {
-          "height": 1.1,
+          "height": 0.7,
           "period": 5.9,
           "direction": "S",
-          "swellHeight": 0.7,
-          "swellPeriod": 5.6,
+          "swellHeight": 0.6,
+          "swellPeriod": 5.7,
           "swellDirection": "S",
-          "windWaveHeight": 0
+          "windWaveHeight": 0.1
         }
       }
     },
     "seagrove-beach": {
       "wind": {
-        "speed": 10,
-        "dir": "NNE",
-        "description": "NNE 5 to 10 mph"
+        "speed": 20,
+        "dir": "WNW",
+        "description": "WNW 20 mph"
       },
-      "weather": "Showers And Thunderstorms · High 63°F",
-      "tide": "High tide ~4:10 PM · Low tide ~3:08 AM · Sunrise 6:29 AM",
-      "sunrise": "6:29 AM",
+      "weather": "Mostly Sunny · High 62°F",
+      "tide": "High tide ~4:52 PM · Low tide ~3:52 AM · Sunrise 6:30 AM",
+      "sunrise": "6:30 AM",
       "sunset": "4:44 PM",
       "stormWindow": "before 10AM",
-      "stormChance": 96,
-      "sky": "Cloudy",
+      "stormChance": 0,
+      "sky": "Bright sun",
       "waterTemp": 69,
       "wave": {
-        "height": 0.7,
-        "period": 5.9,
-        "direction": "S",
-        "swellHeight": 0.6,
-        "swellPeriod": 5.7,
+        "height": 3,
+        "period": 3.8,
+        "direction": "W",
+        "swellHeight": 1.2,
+        "swellPeriod": 4.6,
         "swellDirection": "S",
-        "windWaveHeight": 0.1
+        "windWaveHeight": 2.8
       },
       "marineSource": {
         "provider": "Open-Meteo Marine API",
         "type": "model",
         "observed": false,
-        "validTime": "2026-12-09T20:30",
-        "fetchedAt": "2026-12-09T20:42:37.525Z",
+        "validTime": "2026-12-10T22:15",
+        "fetchedAt": "2026-12-10T22:28:35.825Z",
         "gridLatitude": 30.291664,
         "gridLongitude": -86.12499
       },
       "forecast": [
         {
-          "day": "Wed, Dec 9",
-          "label": "Today",
-          "high": 63,
-          "low": null,
-          "wind": "NNE 5 to 10 mph",
-          "storms": 96,
-          "headline": "Showers And Thunderstorms",
-          "fishingScore": 4.7,
-          "aiCall": "Showers and thunderstorms. Mostly cloudy. High near 63, with temperatures falling to around 59 in the afternoon. North northeast wind 5 to 10 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
-          "emoji": "⛈️"
-        },
-        {
           "day": "Thu, Dec 10",
-          "label": "Tomorrow",
+          "label": "Today",
           "high": 62,
           "low": null,
-          "wind": "WNW 10 to 20 mph",
-          "storms": 1,
-          "headline": "Partly Sunny",
+          "wind": "WNW 20 mph",
+          "storms": 0,
+          "headline": "Mostly Sunny",
           "fishingScore": 7.5,
-          "aiCall": "Partly sunny, with a high near 62. West northwest wind 10 to 20 mph, with gusts as high as 30 mph.",
+          "aiCall": "Mostly sunny, with a high near 62. West northwest wind around 20 mph, with gusts as high as 30 mph.",
           "emoji": "☀️"
         },
         {
           "day": "Fri, Dec 11",
-          "label": "Friday",
-          "high": 57,
+          "label": "Tomorrow",
+          "high": 58,
           "low": null,
-          "wind": "N 5 to 10 mph",
+          "wind": "NNW 5 to 15 mph",
           "storms": 0,
           "headline": "Sunny",
-          "fishingScore": 9,
-          "aiCall": "Sunny, with a high near 57. North wind 5 to 10 mph, with gusts as high as 20 mph.",
+          "fishingScore": 8.5,
+          "aiCall": "Sunny. High near 58, with temperatures falling to around 55 in the afternoon. North northwest wind 5 to 15 mph.",
+          "emoji": "☀️"
+        },
+        {
+          "day": "Sat, Dec 12",
+          "label": "Saturday",
+          "high": 62,
+          "low": null,
+          "wind": "E 10 to 15 mph",
+          "storms": 7,
+          "headline": "Partly Sunny",
+          "fishingScore": 8.2,
+          "aiCall": "Partly sunny, with a high near 62. East wind 10 to 15 mph.",
           "emoji": "☀️"
         }
       ],
       "openMeteo": [
         {
-          "high": 65,
-          "low": 50,
-          "stormChance": 89,
-          "windSpeed": 10,
-          "windDir": "NE",
-          "summary": "Rain"
-        },
-        {
-          "high": 60,
-          "low": 47,
-          "stormChance": 18,
-          "windSpeed": 16,
-          "windDir": "NW",
-          "summary": "Overcast"
-        },
-        {
           "high": 61,
+          "low": 50,
+          "stormChance": 41,
+          "windSpeed": 14,
+          "windDir": "NW",
+          "summary": "Fog"
+        },
+        {
+          "high": 55,
           "low": 43,
           "stormChance": 0,
-          "windSpeed": 13,
+          "windSpeed": 11,
           "windDir": "N",
           "summary": "Clear"
+        },
+        {
+          "high": 63,
+          "low": 40,
+          "stormChance": 22,
+          "windSpeed": 11,
+          "windDir": "E",
+          "summary": "Light drizzle"
         }
       ],
       "previousDay": {
         "wind": {
-          "dir": "NW",
-          "speed": 5
+          "dir": "NNE",
+          "speed": 10
         },
-        "high": 64,
-        "stormChance": 0,
-        "tide": "High tide ~3:25 PM · Low tide ~2:17 AM · Sunrise 6:28 AM",
+        "high": 63,
+        "stormChance": 96,
+        "tide": "High tide ~4:10 PM · Low tide ~3:08 AM · Sunrise 6:29 AM",
         "wave": {
-          "height": 1.1,
+          "height": 0.7,
           "period": 5.9,
           "direction": "S",
-          "swellHeight": 0.7,
-          "swellPeriod": 5.6,
+          "swellHeight": 0.6,
+          "swellPeriod": 5.7,
           "swellDirection": "S",
-          "windWaveHeight": 0
+          "windWaveHeight": 0.1
         }
       }
     },
     "inlet-beach": {
       "wind": {
-        "speed": 5,
-        "dir": "N",
-        "description": "N 5 mph"
+        "speed": 20,
+        "dir": "WNW",
+        "description": "WNW 15 to 20 mph"
       },
-      "weather": "Showers And Thunderstorms · High 63°F",
-      "tide": "High tide ~4:10 PM · Low tide ~3:08 AM · Sunrise 6:29 AM",
+      "weather": "Mostly Sunny · High 61°F",
+      "tide": "High tide ~4:52 PM · Low tide ~3:52 AM · Sunrise 6:29 AM",
       "sunrise": "6:29 AM",
-      "sunset": "4:43 PM",
+      "sunset": "4:44 PM",
       "stormWindow": "before 10AM",
-      "stormChance": 97,
-      "sky": "Cloudy",
+      "stormChance": 0,
+      "sky": "Bright sun",
       "waterTemp": 69,
       "wave": {
-        "height": 0.7,
-        "period": 6.1,
-        "direction": "S",
-        "swellHeight": 0.6,
-        "swellPeriod": 5.6,
+        "height": 2.9,
+        "period": 3.9,
+        "direction": "W",
+        "swellHeight": 1.2,
+        "swellPeriod": 4.5,
         "swellDirection": "S",
-        "windWaveHeight": 0.1
+        "windWaveHeight": 2.6
       },
       "marineSource": {
         "provider": "Open-Meteo Marine API",
         "type": "model",
         "observed": false,
-        "validTime": "2026-12-09T20:30",
-        "fetchedAt": "2026-12-09T20:42:38.241Z",
+        "validTime": "2026-12-10T22:15",
+        "fetchedAt": "2026-12-10T22:28:36.651Z",
         "gridLatitude": 30.291664,
         "gridLongitude": -86.04166
       },
       "forecast": [
         {
-          "day": "Wed, Dec 9",
-          "label": "Today",
-          "high": 63,
-          "low": null,
-          "wind": "N 5 mph",
-          "storms": 97,
-          "headline": "Showers And Thunderstorms",
-          "fishingScore": 4.6,
-          "aiCall": "Showers and thunderstorms. Mostly cloudy. High near 63, with temperatures falling to around 58 in the afternoon. North wind around 5 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
-          "emoji": "⛈️"
-        },
-        {
           "day": "Thu, Dec 10",
-          "label": "Tomorrow",
+          "label": "Today",
           "high": 61,
           "low": null,
-          "wind": "WNW 10 to 15 mph",
-          "storms": 1,
-          "headline": "Partly Sunny",
-          "fishingScore": 8.5,
-          "aiCall": "Partly sunny, with a high near 61. West northwest wind 10 to 15 mph, with gusts as high as 30 mph.",
+          "wind": "WNW 15 to 20 mph",
+          "storms": 0,
+          "headline": "Mostly Sunny",
+          "fishingScore": 7.5,
+          "aiCall": "Mostly sunny, with a high near 61. West northwest wind 15 to 20 mph.",
           "emoji": "☀️"
         },
         {
           "day": "Fri, Dec 11",
-          "label": "Friday",
+          "label": "Tomorrow",
           "high": 57,
           "low": null,
-          "wind": "N 5 to 10 mph",
+          "wind": "NNW 5 to 10 mph",
           "storms": 0,
           "headline": "Sunny",
           "fishingScore": 9,
-          "aiCall": "Sunny, with a high near 57. North wind 5 to 10 mph.",
+          "aiCall": "Sunny. High near 57, with temperatures falling to around 53 in the afternoon. North northwest wind 5 to 10 mph.",
+          "emoji": "☀️"
+        },
+        {
+          "day": "Sat, Dec 12",
+          "label": "Saturday",
+          "high": 61,
+          "low": null,
+          "wind": "E 5 to 10 mph",
+          "storms": 7,
+          "headline": "Areas Of Frost then Partly Sunny",
+          "fishingScore": 8.7,
+          "aiCall": "Areas of frost before 8am. Partly sunny, with a high near 61. East wind 5 to 10 mph, with gusts as high as 20 mph.",
           "emoji": "☀️"
         }
       ],
       "openMeteo": [
         {
-          "high": 66,
-          "low": 51,
-          "stormChance": 90,
-          "windSpeed": 10,
-          "windDir": "NE",
-          "summary": "Heavy rain"
-        },
-        {
-          "high": 60,
-          "low": 48,
-          "stormChance": 20,
-          "windSpeed": 13,
-          "windDir": "NW",
-          "summary": "Overcast"
-        },
-        {
-          "high": 61,
-          "low": 42,
-          "stormChance": 0,
+          "high": 62,
+          "low": 50,
+          "stormChance": 44,
           "windSpeed": 12,
+          "windDir": "NW",
+          "summary": "Fog"
+        },
+        {
+          "high": 55,
+          "low": 43,
+          "stormChance": 0,
+          "windSpeed": 10,
           "windDir": "N",
           "summary": "Clear"
+        },
+        {
+          "high": 63,
+          "low": 40,
+          "stormChance": 22,
+          "windSpeed": 15,
+          "windDir": "E",
+          "summary": "Light drizzle"
         }
       ],
       "previousDay": {
         "wind": {
-          "dir": "NW",
+          "dir": "N",
           "speed": 5
         },
-        "high": 64,
-        "stormChance": 0,
-        "tide": "High tide ~3:25 PM · Low tide ~2:17 AM · Sunrise 6:28 AM",
+        "high": 63,
+        "stormChance": 97,
+        "tide": "High tide ~4:10 PM · Low tide ~3:08 AM · Sunrise 6:29 AM",
         "wave": {
-          "height": 1.1,
-          "period": 6,
+          "height": 0.7,
+          "period": 6.1,
           "direction": "S",
-          "swellHeight": 0.7,
+          "swellHeight": 0.6,
           "swellPeriod": 5.6,
           "swellDirection": "S",
-          "windWaveHeight": 0
+          "windWaveHeight": 0.1
         }
       }
     }
