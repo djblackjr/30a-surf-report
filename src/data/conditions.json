@@ -13,7 +13,7 @@
       "sourceUrl": "https://www.visitsouthwalton.com/beach-safety/",
       "nwsProductUrl": "https://api.weather.gov/products/250ef42e-23d8-4eb8-905e-1734b596f3cd",
       "nwsIssuedAt": "2026-12-20T08:05:00+00:00",
-      "updatedAt": "2026-12-20T08:21:24.348Z",
+      "updatedAt": "2026-12-20T12:02:09.348Z",
       "officialPostedAt": "2026-12-16 04:02:16"
     },
     "surfBiteStatus": "current",
@@ -21,7 +21,7 @@
     "surfBiteSource": "Northwest Florida Fishing Report",
     "surfBiteSourceUrl": "https://northwestfloridafishingreport.libsyn.com/last-minute-christmas-gifts-every-angler-will-love",
     "surfBiteSourceDate": "2026-12-17",
-    "surfBiteRefreshedAt": "2026-12-20T08:21:24.393Z",
+    "surfBiteRefreshedAt": "2026-12-20T12:02:09.404Z",
     "tideEvents": [
       {
         "type": "L",
@@ -33,7 +33,7 @@
       }
     ],
     "moonPhase": "Waxing Gibbous (~93% illuminated) — strong tidal push (spring tide)",
-    "lastUpdated": "12/20/2026, 2:21:23 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) + Open-Meteo Marine · Auto-refreshed",
+    "lastUpdated": "12/20/2026, 6:02:02 AM CT · Source: National Weather Service + NOAA Tides (station 8729511) + Open-Meteo Marine · Auto-refreshed",
     "surfBiteSourceKind": "podcast",
     "surfBiteHeadline": "Last-Minute Christmas Gifts Every Angler Will Love",
     "surfBiteMentionsSurf": true
@@ -54,20 +54,20 @@
       "sky": "Cloudy",
       "waterTemp": 65,
       "wave": {
-        "height": 0.7,
-        "period": 4.1,
-        "direction": "N",
+        "height": 0.9,
+        "period": 3.1,
+        "direction": "NE",
         "swellHeight": 0.3,
-        "swellPeriod": 7.6,
+        "swellPeriod": 6.1,
         "swellDirection": "S",
-        "windWaveHeight": 0.6
+        "windWaveHeight": 0.9
       },
       "marineSource": {
         "provider": "Open-Meteo Marine API",
         "type": "model",
         "observed": false,
-        "validTime": "2026-12-20T08:15",
-        "fetchedAt": "2026-12-20T08:21:20.720Z",
+        "validTime": "2026-12-20T12:00",
+        "fetchedAt": "2026-12-20T12:00:26.668Z",
         "gridLatitude": 30.375,
         "gridLongitude": -86.29166
       },
@@ -105,7 +105,7 @@
           "storms": 88,
           "headline": "Rain Showers",
           "fishingScore": 4,
-          "aiCall": "Rain showers before 3pm, then showers and thunderstorms. Mostly cloudy, with a high near 68. Chance of precipitation is 90%.",
+          "aiCall": "Rain showers before 3pm, then showers and thunderstorms. Mostly cloudy, with a high near 68. East southeast wind 15 to 25 mph. Chance of precipitation is 90%.",
           "emoji": "🌧️"
         }
       ],
@@ -127,30 +127,30 @@
           "summary": "Overcast"
         },
         {
-          "high": 67,
-          "low": 53,
-          "stormChance": 94,
-          "windSpeed": 16,
-          "windDir": "SE",
-          "summary": "Rain showers"
+          "high": 65,
+          "low": 51,
+          "stormChance": 95,
+          "windSpeed": 14,
+          "windDir": "E",
+          "summary": "Heavy drizzle"
         }
       ],
       "previousDay": {
         "wind": {
-          "dir": "N",
-          "speed": 15
+          "dir": "E",
+          "speed": 10
         },
-        "high": 55,
+        "high": 57,
         "stormChance": 0,
-        "tide": "High tide ~12:25 PM · Low tide ~10:27 PM · Sunrise 6:36 AM",
+        "tide": "High tide ~12:59 PM · Low tide ~11:11 PM · Sunrise 6:37 AM",
         "wave": {
-          "height": 1.6,
-          "period": 3.1,
+          "height": 0.7,
+          "period": 4.1,
           "direction": "N",
-          "swellHeight": 0.4,
-          "swellPeriod": 6.9,
+          "swellHeight": 0.3,
+          "swellPeriod": 7.6,
           "swellDirection": "S",
-          "windWaveHeight": 1.5
+          "windWaveHeight": 0.6
         }
       }
     },
@@ -220,7 +220,7 @@
           "storms": 88,
           "headline": "Rain Showers",
           "fishingScore": 5,
-          "aiCall": "Rain showers before 3pm, then showers and thunderstorms. Mostly cloudy, with a high near 68. Chance of precipitation is 90%.",
+          "aiCall": "Rain showers before 3pm, then showers and thunderstorms. Mostly cloudy, with a high near 68. East southeast wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 90%.",
           "emoji": "🌧️"
         }
       ],
@@ -252,20 +252,20 @@
       ],
       "previousDay": {
         "wind": {
-          "dir": "N",
-          "speed": 15
+          "dir": "E",
+          "speed": 5
         },
-        "high": 58,
+        "high": 56,
         "stormChance": 0,
-        "tide": "High tide ~12:25 PM · Low tide ~10:27 PM · Sunrise 6:36 AM",
+        "tide": "High tide ~12:59 PM · Low tide ~11:11 PM · Sunrise 6:36 AM",
         "wave": {
-          "height": 1.4,
-          "period": 3.1,
+          "height": 0.6,
+          "period": 4.6,
           "direction": "N",
-          "swellHeight": 0.4,
-          "swellPeriod": 6.7,
+          "swellHeight": 0.3,
+          "swellPeriod": 7.5,
           "swellDirection": "S",
-          "windWaveHeight": 1.4
+          "windWaveHeight": 0.5
         }
       }
     },
@@ -284,20 +284,20 @@
       "sky": "Cloudy",
       "waterTemp": 66,
       "wave": {
-        "height": 0.7,
-        "period": 3.9,
-        "direction": "S",
+        "height": 0.9,
+        "period": 3.4,
+        "direction": "NE",
         "swellHeight": 0.3,
-        "swellPeriod": 6.9,
+        "swellPeriod": 7.1,
         "swellDirection": "S",
-        "windWaveHeight": 0.6
+        "windWaveHeight": 0.8
       },
       "marineSource": {
         "provider": "Open-Meteo Marine API",
         "type": "model",
         "observed": false,
-        "validTime": "2026-12-20T08:15",
-        "fetchedAt": "2026-12-20T08:21:22.653Z",
+        "validTime": "2026-12-20T12:00",
+        "fetchedAt": "2026-12-20T12:01:27.330Z",
         "gridLatitude": 30.291664,
         "gridLongitude": -86.12499
       },
@@ -335,14 +335,14 @@
           "storms": 88,
           "headline": "Rain Showers",
           "fishingScore": 4,
-          "aiCall": "Rain showers before 3pm, then showers and thunderstorms. Mostly cloudy, with a high near 68. Chance of precipitation is 90%.",
+          "aiCall": "Rain showers before 3pm, then showers and thunderstorms. Mostly cloudy, with a high near 68. East southeast wind 10 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 90%.",
           "emoji": "🌧️"
         }
       ],
       "openMeteo": [
         {
           "high": 55,
-          "low": 36,
+          "low": 37,
           "stormChance": 1,
           "windSpeed": 8,
           "windDir": "E",
@@ -357,30 +357,30 @@
           "summary": "Overcast"
         },
         {
-          "high": 68,
+          "high": 66,
           "low": 52,
           "stormChance": 94,
-          "windSpeed": 16,
-          "windDir": "SE",
+          "windSpeed": 15,
+          "windDir": "E",
           "summary": "Rain showers"
         }
       ],
       "previousDay": {
         "wind": {
-          "dir": "N",
-          "speed": 15
+          "dir": "E",
+          "speed": 10
         },
-        "high": 55,
+        "high": 57,
         "stormChance": 0,
-        "tide": "High tide ~12:25 PM · Low tide ~10:27 PM · Sunrise 6:36 AM",
+        "tide": "High tide ~12:59 PM · Low tide ~11:11 PM · Sunrise 6:36 AM",
         "wave": {
-          "height": 1.8,
-          "period": 3.3,
-          "direction": "NW",
-          "swellHeight": 0.5,
-          "swellPeriod": 4.8,
+          "height": 0.7,
+          "period": 3.9,
+          "direction": "S",
+          "swellHeight": 0.3,
+          "swellPeriod": 6.9,
           "swellDirection": "S",
-          "windWaveHeight": 1.6
+          "windWaveHeight": 0.6
         }
       }
     },
@@ -450,7 +450,7 @@
           "storms": 88,
           "headline": "Rain Showers",
           "fishingScore": 4,
-          "aiCall": "Rain showers before 3pm, then showers and thunderstorms. Mostly cloudy, with a high near 68. Chance of precipitation is 90%.",
+          "aiCall": "Rain showers before 3pm, then showers and thunderstorms. Mostly cloudy, with a high near 68. East southeast wind 10 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 90%.",
           "emoji": "🌧️"
         }
       ],
@@ -482,20 +482,20 @@
       ],
       "previousDay": {
         "wind": {
-          "dir": "N",
-          "speed": 15
+          "dir": "E",
+          "speed": 10
         },
-        "high": 55,
+        "high": 57,
         "stormChance": 0,
-        "tide": "High tide ~12:25 PM · Low tide ~10:27 PM · Sunrise 6:35 AM",
+        "tide": "High tide ~12:59 PM · Low tide ~11:11 PM · Sunrise 6:36 AM",
         "wave": {
-          "height": 1.8,
-          "period": 3.3,
-          "direction": "NW",
-          "swellHeight": 0.5,
-          "swellPeriod": 4.8,
+          "height": 0.7,
+          "period": 3.9,
+          "direction": "S",
+          "swellHeight": 0.3,
+          "swellPeriod": 6.9,
           "swellDirection": "S",
-          "windWaveHeight": 1.6
+          "windWaveHeight": 0.6
         }
       }
     },
@@ -514,20 +514,20 @@
       "sky": "Cloudy",
       "waterTemp": 66,
       "wave": {
-        "height": 0.6,
-        "period": 5,
+        "height": 0.7,
+        "period": 4.4,
         "direction": "S",
         "swellHeight": 0.3,
-        "swellPeriod": 6.9,
+        "swellPeriod": 7.2,
         "swellDirection": "S",
-        "windWaveHeight": 0.4
+        "windWaveHeight": 0.6
       },
       "marineSource": {
         "provider": "Open-Meteo Marine API",
         "type": "model",
         "observed": false,
-        "validTime": "2026-12-20T08:15",
-        "fetchedAt": "2026-12-20T08:21:23.884Z",
+        "validTime": "2026-12-20T12:00",
+        "fetchedAt": "2026-12-20T12:02:02.013Z",
         "gridLatitude": 30.291664,
         "gridLongitude": -86.04166
       },
@@ -565,14 +565,14 @@
           "storms": 87,
           "headline": "Rain Showers",
           "fishingScore": 5,
-          "aiCall": "Rain showers before 3pm, then showers and thunderstorms. Mostly cloudy, with a high near 68. Chance of precipitation is 90%.",
+          "aiCall": "Rain showers before 3pm, then showers and thunderstorms. Mostly cloudy, with a high near 68. East southeast wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 90%.",
           "emoji": "🌧️"
         }
       ],
       "openMeteo": [
         {
           "high": 55,
-          "low": 36,
+          "low": 37,
           "stormChance": 1,
           "windSpeed": 8,
           "windDir": "NE",
@@ -581,36 +581,36 @@
         {
           "high": 63,
           "low": 44,
-          "stormChance": 2,
+          "stormChance": 1,
           "windSpeed": 6,
           "windDir": "E",
           "summary": "Overcast"
         },
         {
-          "high": 66,
-          "low": 54,
-          "stormChance": 95,
-          "windSpeed": 19,
+          "high": 65,
+          "low": 55,
+          "stormChance": 94,
+          "windSpeed": 17,
           "windDir": "E",
           "summary": "Rain showers"
         }
       ],
       "previousDay": {
         "wind": {
-          "dir": "N",
-          "speed": 10
+          "dir": "E",
+          "speed": 5
         },
-        "high": 58,
+        "high": 56,
         "stormChance": 0,
-        "tide": "High tide ~12:25 PM · Low tide ~10:27 PM · Sunrise 6:35 AM",
+        "tide": "High tide ~12:59 PM · Low tide ~11:11 PM · Sunrise 6:35 AM",
         "wave": {
-          "height": 1.5,
-          "period": 3.3,
-          "direction": "NW",
-          "swellHeight": 0.5,
-          "swellPeriod": 3.5,
-          "swellDirection": "W",
-          "windWaveHeight": 1.4
+          "height": 0.6,
+          "period": 5,
+          "direction": "S",
+          "swellHeight": 0.3,
+          "swellPeriod": 6.9,
+          "swellDirection": "S",
+          "windWaveHeight": 0.4
         }
       }
     }
